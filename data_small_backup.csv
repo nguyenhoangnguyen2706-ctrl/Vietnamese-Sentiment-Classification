@@ -1,0 +1,17 @@
+
+text,label
+"Sản phẩm rất tốt, tôi rất hài lòng",Positive
+"Dịch vụ tuyệt vời, nhân viên nhiệt tình",Positive
+"Tôi rất thích sản phẩm này",Positive
+"Chất lượng quá kém, tôi thất vọng",Negative
+"Thái độ phục vụ rất tệ",Negative
+"Tôi không hài lòng với sản phẩm",Negative
+"Sản phẩm đã được giao hôm nay",Neutral
+"Cửa hàng mở cửa lúc 8 giờ sáng",Neutral
+"Tôi vừa nhận được đơn hàng",Neutral
+"Nhân viên phục vụ rất chu đáo",Positive
+"Trải nghiệm mua hàng thật tồi tệ",Negative
+"Đơn hàng đang được vận chuyển",Neutral
+"Ứng dụng sử dụng rất dễ dàng",Positive
+"Tôi không muốn sử dụng dịch vụ này nữa",Negative
+"Đây là thông báo xác nhận đơn hàng",Neutral
